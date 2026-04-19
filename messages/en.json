@@ -1,0 +1,122 @@
+{
+  "nav": {
+    "apartments": "Apartments",
+    "owners": "Property Owners",
+    "about": "About",
+    "contact": "Contact",
+    "cta": "List my property"
+  },
+  "hero": {
+    "title": "Your apartment earns money.",
+    "subtitle": "You do nothing.",
+    "search_destination": "Destination",
+    "search_checkin": "Check-in",
+    "search_checkout": "Check-out",
+    "search_guests": "Guests",
+    "search_button": "Search"
+  },
+  "stats": {
+    "apartments": "managed apartments",
+    "rating": "Google rating",
+    "occupancy": "occupancy rate",
+    "experience": "years experience"
+  },
+  "featured": {
+    "title": "Our top properties",
+    "cta": "View all apartments"
+  },
+  "owners_block": {
+    "title": "Let us manage your property",
+    "subtitle": "We handle everything. You collect.",
+    "benefit1": "Zero daily management",
+    "benefit2": "AI-optimized revenue",
+    "benefit3": "Transparent monthly reports",
+    "cta": "Learn more"
+  },
+  "process": {
+    "title": "How it works",
+    "step1_title": "Free audit",
+    "step1_desc": "We assess your property's potential",
+    "step2_title": "Listing setup",
+    "step2_desc": "Pro photos, optimized listings",
+    "step3_title": "Full management",
+    "step3_desc": "Keys, cleaning, guest support",
+    "step4_title": "Monthly payout",
+    "step4_desc": "Your revenue every month, effortlessly"
+  },
+  "testimonials": {
+    "title": "What our clients say"
+  },
+  "double_cta": {
+    "traveler_title": "Find an apartment",
+    "traveler_cta": "Browse listings",
+    "owner_title": "List my property",
+    "owner_cta": "Estimate my revenue"
+  },
+  "owners_page": {
+    "hero_title": "Your apartment earns money. You do nothing.",
+    "hero_cta": "Estimate my revenue",
+    "simulator_title": "Estimate your revenue",
+    "simulator_surface": "Surface area (m²)",
+    "simulator_type": "Property type",
+    "simulator_type_studio": "Studio",
+    "simulator_type_1br": "1 bedroom",
+    "simulator_type_2br": "2 bedrooms",
+    "simulator_type_3br": "3 bedrooms +",
+    "simulator_location": "Area",
+    "simulator_location_marina": "Dubai Marina",
+    "simulator_location_downtown": "Downtown",
+    "simulator_location_palm": "Palm Jumeirah",
+    "simulator_location_jbr": "JBR",
+    "simulator_location_other": "Other",
+    "simulator_cta": "Calculate",
+    "simulator_result": "Monthly estimate",
+    "simulator_expert_cta": "Confirm with an expert",
+    "services_title": "What we manage for you",
+    "faq_title": "Frequently asked questions"
+  },
+  "apartments_page": {
+    "title": "Our apartments",
+    "filters_price": "Price",
+    "filters_bedrooms": "Bedrooms",
+    "filters_amenities": "Amenities",
+    "load_more": "Load more",
+    "per_night": "/ night",
+    "book": "Book",
+    "checkin": "Check-in",
+    "checkout": "Check-out",
+    "book_now": "Book now",
+    "amenities": "Amenities",
+    "reviews": "Reviews"
+  },
+  "about_page": {
+    "title": "About FlatLab",
+    "method_title": "The FlatLab method"
+  },
+  "contact_page": {
+    "title": "Contact us",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Message",
+    "send": "Send",
+    "whatsapp": "Chat on WhatsApp",
+    "audit": "Request a free audit"
+  },
+  "form": {
+    "name": "Full name",
+    "email": "Email address",
+    "phone": "Phone number",
+    "property_type": "Property type",
+    "message": "Message",
+    "submit": "Send my request",
+    "success": "Message sent! We'll get back to you within 24h.",
+    "whatsapp_cta": "Or chat on WhatsApp"
+  },
+  "footer": {
+    "tagline": "Short-term rental management in Dubai.",
+    "nav_heading": "Navigation",
+    "contact_heading": "Contact",
+    "legal": "© 2026 FlatLab. All rights reserved."
+  }
+}

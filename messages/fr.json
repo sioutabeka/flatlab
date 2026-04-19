@@ -1,0 +1,122 @@
+{
+  "nav": {
+    "apartments": "Appartements",
+    "owners": "Propriétaires",
+    "about": "À propos",
+    "contact": "Contact",
+    "cta": "Confier mon bien"
+  },
+  "hero": {
+    "title": "Votre appartement génère des revenus.",
+    "subtitle": "Vous ne faites rien.",
+    "search_destination": "Destination",
+    "search_checkin": "Arrivée",
+    "search_checkout": "Départ",
+    "search_guests": "Voyageurs",
+    "search_button": "Rechercher"
+  },
+  "stats": {
+    "apartments": "appartements gérés",
+    "rating": "note Google",
+    "occupancy": "taux d'occupation",
+    "experience": "ans d'expérience"
+  },
+  "featured": {
+    "title": "Nos meilleurs logements",
+    "cta": "Voir tous les appartements"
+  },
+  "owners_block": {
+    "title": "Confiez-nous votre bien",
+    "subtitle": "Nous gérons tout. Vous encaissez.",
+    "benefit1": "Zéro gestion au quotidien",
+    "benefit2": "Revenus optimisés par IA",
+    "benefit3": "Reporting mensuel transparent",
+    "cta": "En savoir plus"
+  },
+  "process": {
+    "title": "Comment ça marche",
+    "step1_title": "Audit gratuit",
+    "step1_desc": "On évalue le potentiel de votre bien",
+    "step2_title": "Mise en ligne",
+    "step2_desc": "Photos pro, annonces optimisées",
+    "step3_title": "Gestion complète",
+    "step3_desc": "Clés, ménage, support voyageurs",
+    "step4_title": "Versement mensuel",
+    "step4_desc": "Vos revenus chaque mois, sans effort"
+  },
+  "testimonials": {
+    "title": "Ce que disent nos clients"
+  },
+  "double_cta": {
+    "traveler_title": "Trouver un appartement",
+    "traveler_cta": "Voir les logements",
+    "owner_title": "Confier mon bien",
+    "owner_cta": "Estimer mes revenus"
+  },
+  "owners_page": {
+    "hero_title": "Votre appartement génère des revenus. Vous ne faites rien.",
+    "hero_cta": "Estimer mes revenus",
+    "simulator_title": "Estimez vos revenus",
+    "simulator_surface": "Surface (m²)",
+    "simulator_type": "Type de bien",
+    "simulator_type_studio": "Studio",
+    "simulator_type_1br": "1 chambre",
+    "simulator_type_2br": "2 chambres",
+    "simulator_type_3br": "3 chambres +",
+    "simulator_location": "Quartier",
+    "simulator_location_marina": "Dubai Marina",
+    "simulator_location_downtown": "Downtown",
+    "simulator_location_palm": "Palm Jumeirah",
+    "simulator_location_jbr": "JBR",
+    "simulator_location_other": "Autre",
+    "simulator_cta": "Calculer",
+    "simulator_result": "Estimation mensuelle",
+    "simulator_expert_cta": "Confirmer avec un expert",
+    "services_title": "Ce que nous gérons pour vous",
+    "faq_title": "Questions fréquentes"
+  },
+  "apartments_page": {
+    "title": "Nos appartements",
+    "filters_price": "Prix",
+    "filters_bedrooms": "Chambres",
+    "filters_amenities": "Équipements",
+    "load_more": "Charger plus",
+    "per_night": "/ nuit",
+    "book": "Réserver",
+    "checkin": "Arrivée",
+    "checkout": "Départ",
+    "book_now": "Réserver maintenant",
+    "amenities": "Équipements",
+    "reviews": "Avis"
+  },
+  "about_page": {
+    "title": "L'agence FlatLab",
+    "method_title": "La méthode FlatLab"
+  },
+  "contact_page": {
+    "title": "Nous contacter",
+    "name": "Nom",
+    "email": "Email",
+    "phone": "Téléphone",
+    "message": "Message",
+    "send": "Envoyer",
+    "whatsapp": "Écrire sur WhatsApp",
+    "audit": "Demander un audit gratuit"
+  },
+  "form": {
+    "name": "Nom complet",
+    "email": "Adresse email",
+    "phone": "Téléphone",
+    "property_type": "Type de bien",
+    "message": "Message",
+    "submit": "Envoyer ma demande",
+    "success": "Message envoyé ! Nous vous répondons sous 24h.",
+    "whatsapp_cta": "Ou écrire sur WhatsApp"
+  },
+  "footer": {
+    "tagline": "La gestion locative courte durée à Dubai.",
+    "nav_heading": "Navigation",
+    "contact_heading": "Contact",
+    "legal": "© 2026 FlatLab. Tous droits réservés."
+  }
+}
